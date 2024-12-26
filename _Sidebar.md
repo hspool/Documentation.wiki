@@ -1,3 +1,4 @@
 # Table of Contents
 - [Home](Home)
-- [Project 1](Project)
+- [Getting Started](Getting-Started)
+- [Project 1](Project-1)
