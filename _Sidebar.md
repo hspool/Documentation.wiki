@@ -1,3 +1,3 @@
 # Table of Contents
 - [Home](Home)
-- [Project](Project 1)
+- [Project 1](Project)
